@@ -1,0 +1,14 @@
+C:\Users\PC7\source\repos\ITScinema\ITScinema\bin\Debug\net8.0\ITScinema.exe
+C:\Users\PC7\source\repos\ITScinema\ITScinema\bin\Debug\net8.0\ITScinema.deps.json
+C:\Users\PC7\source\repos\ITScinema\ITScinema\bin\Debug\net8.0\ITScinema.runtimeconfig.json
+C:\Users\PC7\source\repos\ITScinema\ITScinema\bin\Debug\net8.0\ITScinema.dll
+C:\Users\PC7\source\repos\ITScinema\ITScinema\bin\Debug\net8.0\ITScinema.pdb
+C:\Users\PC7\source\repos\ITScinema\ITScinema\obj\Debug\net8.0\ITScinema.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC7\source\repos\ITScinema\ITScinema\obj\Debug\net8.0\ITScinema.AssemblyInfoInputs.cache
+C:\Users\PC7\source\repos\ITScinema\ITScinema\obj\Debug\net8.0\ITScinema.AssemblyInfo.cs
+C:\Users\PC7\source\repos\ITScinema\ITScinema\obj\Debug\net8.0\ITScinema.csproj.CoreCompileInputs.cache
+C:\Users\PC7\source\repos\ITScinema\ITScinema\obj\Debug\net8.0\ITScinema.dll
+C:\Users\PC7\source\repos\ITScinema\ITScinema\obj\Debug\net8.0\refint\ITScinema.dll
+C:\Users\PC7\source\repos\ITScinema\ITScinema\obj\Debug\net8.0\ITScinema.pdb
+C:\Users\PC7\source\repos\ITScinema\ITScinema\obj\Debug\net8.0\ITScinema.genruntimeconfig.cache
+C:\Users\PC7\source\repos\ITScinema\ITScinema\obj\Debug\net8.0\ref\ITScinema.dll
